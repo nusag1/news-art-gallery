@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-11-29",
+  "title": "1500の粒が、海をわたる日曜",
+  "mood": [
+   "しずか",
+   "こまやか",
+   "ひろがる"
+  ],
+  "caption": "電気自動車の中に1500個をこえるパワー半導体がある、という話を、画面いっぱいの細かい銀色の粒にしました。台湾に店を広げるワークマンは、海の向こうへ広がるオレンジの輪。やりたいことを突き詰める高専の話は、まっすぐ伸びる紺の流れにしました。全体は、日曜の朝らしく静かな色でまとめています。",
+  "art": {
+   "seed": 20261129,
+   "bg": "#edeae3",
+   "palette": [
+    "#8a929c",
+    "#e07b2e",
+    "#25406b",
+    "#cfd8dc",
+    "#b7c48e"
+   ],
+   "layers": [
+    {
+     "kind": "bloom",
+     "color": 3,
+     "count": 6,
+     "size": 0.7,
+     "chaos": 0.25,
+     "alpha": 0.4
+    },
+    {
+     "kind": "waves",
+     "color": 4,
+     "count": 7,
+     "size": 0.4,
+     "chaos": 0.3,
+     "alpha": 0.4
+    },
+    {
+     "kind": "flow",
+     "color": 2,
+     "count": 140,
+     "size": 0.45,
+     "chaos": 0.25,
+     "alpha": 0.7
+    },
+    {
+     "kind": "rings",
+     "color": 1,
+     "count": 5,
+     "size": 0.5,
+     "chaos": 0.2,
+     "alpha": 0.7
+    },
+    {
+     "kind": "grain",
+     "color": 0,
+     "count": 15,
+     "size": 0.15,
+     "chaos": 0.4,
+     "alpha": 0.7
+    }
+   ]
+  },
+  "sources": [
+   {
+    "title": "パワー半導体はEVの中で何してる？ 搭載数1500超でガソリン車の3倍",
+    "url": "https://www.nikkei.com/article/DGXZQOUC237IL0T21C26A0000000/",
+    "role": "銀色の細かい粒（grain）"
+   },
+   {
+    "title": "ワークマン世界へ、台湾で30年に30店 機能性・安さをアジアに輸出",
+    "url": "https://www.nikkei.com/article/DGXZQOUC255RL0V21C26A1000000/",
+    "role": "オレンジの輪（rings）"
+   },
+   {
+    "title": "人材の宝庫の高専「やりたいこと突き詰められる」 先輩が語る魅力",
+    "url": "https://www.nikkei.com/article/DGXZQOUC27A9X0X21C26A1000000/",
+    "role": "紺のまっすぐな流れ（flow）"
+   }
+  ]
+ },
+ {
   "date": "2026-11-28",
   "title": "肩書きの格子がほどける、雨の土曜",
   "mood": [

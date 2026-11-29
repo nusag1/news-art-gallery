@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "月曜の空に、衛星とメモリーの雨",
+  "mood": [
+   "つめたい",
+   "うごく",
+   "ゆらぐ"
+  ],
+  "caption": "スペースXの衛星通信がAIへの投資を支えている、という話を、空に並ぶ白い輪にしました。メモリーの値段が下がっていく話は、上から降る青紫の細かい粒。テスラのロボタクシーが月額で使う形に変わる話は、ぐるぐる回り続ける赤い流れにしています。週のはじまりらしく、少し冷たい冬の色です。",
+  "art": {
+   "seed": 20261130,
+   "bg": "#e6e9ee",
+   "palette": [
+    "#5b5f97",
+    "#c8423a",
+    "#f4f6f8",
+    "#9fb3c8",
+    "#2b2d42"
+   ],
+   "layers": [
+    {
+     "kind": "bloom",
+     "color": 3,
+     "count": 5,
+     "size": 0.75,
+     "chaos": 0.2,
+     "alpha": 0.45
+    },
+    {
+     "kind": "rings",
+     "color": 2,
+     "count": 6,
+     "size": 0.45,
+     "chaos": 0.25,
+     "alpha": 0.8
+    },
+    {
+     "kind": "grain",
+     "color": 0,
+     "count": 18,
+     "size": 0.15,
+     "chaos": 0.5,
+     "alpha": 0.6
+    },
+    {
+     "kind": "flow",
+     "color": 1,
+     "count": 110,
+     "size": 0.4,
+     "chaos": 0.45,
+     "alpha": 0.65
+    },
+    {
+     "kind": "waves",
+     "color": 4,
+     "count": 4,
+     "size": 0.3,
+     "chaos": 0.2,
+     "alpha": 0.3
+    }
+   ]
+  },
+  "sources": [
+   {
+    "title": "スペースX、稼ぎの実態は「設備貸し」 衛星通信でAI投資の資金捻出",
+    "url": "https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/",
+    "role": "空に並ぶ白い輪（rings）"
+   },
+   {
+    "title": "キオクシアに迫るメモリー価格の下落市場に利益予想引き下げの動き",
+    "url": "https://www.nikkei.com/article/DGXZQOUB26BBB0W6A121C2000000/",
+    "role": "降ってくる青紫の粒（grain）"
+   },
+   {
+    "title": "テスラ、サイバーキャブを個人販売月額課金型の事業へ転換",
+    "url": "https://www.nikkei.com/article/DGXZQOUC172UB0X11C26A1000000/",
+    "role": "回り続ける赤い流れ（flow）"
+   }
+  ]
+ },
+ {
   "date": "2026-11-29",
   "title": "1500の粒が、海をわたる日曜",
   "mood": [

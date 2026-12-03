@@ -1,5 +1,98 @@
 [
  {
+  "date": "2026-12-04",
+  "title": "液晶の工場に灯る新しい火",
+  "mood": [
+   "熱",
+   "転換",
+   "ざわつき"
+  ],
+  "caption": "シャープの液晶工場がAI半導体の工場に変わる話を、真ん中の大きな橙の丸にしました。キオクシアの2兆円の配当は、金色の流れが外へあふれていく形に。アンソロピックの上場来高値は、青い破片が上に跳ねるように散らしています。そこへ「建設現場にAIを」の格子を薄く敷いて、仕組みごと変わっていく朝にしました。",
+  "art": {
+   "seed": 20261204,
+   "bg": "#efe9e0",
+   "palette": [
+    "#e2733b",
+    "#c9a227",
+    "#2f6fae",
+    "#7a8a99",
+    "#3b3b48"
+   ],
+   "layers": [
+    {
+     "kind": "bloom",
+     "color": 3,
+     "count": 6,
+     "size": 0.7,
+     "chaos": 0.3,
+     "alpha": 0.35
+    },
+    {
+     "kind": "grid",
+     "color": 4,
+     "count": 14,
+     "size": 0.4,
+     "chaos": 0.15,
+     "alpha": 0.25
+    },
+    {
+     "kind": "flow",
+     "color": 1,
+     "count": 220,
+     "size": 0.5,
+     "chaos": 0.45,
+     "alpha": 0.75
+    },
+    {
+     "kind": "sun",
+     "color": 0,
+     "count": 1,
+     "size": 0.55,
+     "chaos": 0.2,
+     "alpha": 0.85
+    },
+    {
+     "kind": "shards",
+     "color": 2,
+     "count": 40,
+     "size": 0.35,
+     "chaos": 0.7,
+     "alpha": 0.8
+    },
+    {
+     "kind": "grain",
+     "color": 4,
+     "count": 12,
+     "size": 0.2,
+     "chaos": 0.5,
+     "alpha": 0.5
+    }
+   ]
+  },
+  "sources": [
+   {
+    "title": "ルネサス、シャープの亀山第2工場を買収へ 液晶からAI半導体に転換",
+    "url": "https://www.nikkei.com/article/DGXZQOUC0354L0T01C26A2000000/",
+    "role": "真ん中の橙の丸（sun）"
+   },
+   {
+    "title": "キオクシアHDに配当金2兆円、「東芝流」株主還元へ広がる思惑",
+    "url": "https://www.nikkei.com/article/DGXZQOFL025ZFTS6A201C2000000/",
+    "role": "金色の流れ（flow）"
+   },
+   {
+    "title": "アンソロピック、一時10%高で上場来高値 ナスダック100に採用観測",
+    "url": "https://www.nikkei.com/article/DGXZQOGN03CU70T01C26A2000000/",
+    "role": "青い破片（shards）"
+   },
+   {
+    "title": "ながら日経 12月4日（金）政府投資案件の建設「AI活用」要件 4.8万人分を省力化",
+    "url": "https://podcasts.apple.com/jp/podcast/id1627014612",
+    "role": "薄い格子（grid）"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "title": "師走の朝、新幹線は海をこえる",
   "mood": [

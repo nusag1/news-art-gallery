@@ -1,5 +1,90 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "三億の星と、朝の値札",
+  "mood": [
+   "澄んでいる",
+   "そわそわ",
+   "すこし明るい"
+  ],
+  "caption": "1枚に星が3億個も写ったという新しい宇宙望遠鏡の初画像は、画面いっぱいの細かな粒に。景気の拡大を予想する経営者が7割という話は、下からのぼる明るい丸にしました。身分を偽って会社に入りこむ話は、すみに落ちたとがった破片。中国からインドへ移る日本車の売れ行きは、横へ流れる線です。遠くは澄んでいるのに、足もとは少しそわそわする朝でした。",
+  "art": {
+   "seed": 20261230,
+   "bg": "#e6e8ee",
+   "palette": [
+    "#1f2c4d",
+    "#e0a13c",
+    "#7f93b8",
+    "#a63d40",
+    "#4f7a78"
+   ],
+   "layers": [
+    {
+     "kind": "bloom",
+     "color": 2,
+     "count": 10,
+     "size": 0.8,
+     "chaos": 0.3,
+     "alpha": 0.4
+    },
+    {
+     "kind": "flow",
+     "color": 4,
+     "count": 150,
+     "size": 0.45,
+     "chaos": 0.35,
+     "alpha": 0.6
+    },
+    {
+     "kind": "sun",
+     "color": 1,
+     "count": 1,
+     "size": 0.45,
+     "chaos": 0.15,
+     "alpha": 0.9
+    },
+    {
+     "kind": "shards",
+     "color": 3,
+     "count": 7,
+     "size": 0.35,
+     "chaos": 0.6,
+     "alpha": 0.75
+    },
+    {
+     "kind": "grain",
+     "color": 0,
+     "count": 170,
+     "size": 0.25,
+     "chaos": 0.7,
+     "alpha": 0.7
+    }
+   ]
+  },
+  "sources": [
+   {
+    "title": "天文学者も圧倒、NASA新宇宙望遠鏡の初画像　1枚に星3億個も",
+    "url": "https://www.nikkei.com/article/DGXZQOSG190WQ0Z11C26A2000000/",
+    "role": "細かな粒"
+   },
+   {
+    "title": "経営者の7割が「国内景気の拡大」を予想 物価高は警戒要因",
+    "url": "https://www.nikkei.com/article/DGXZQOUC238FK0T21C26A2000000/",
+    "role": "明るい丸"
+   },
+   {
+    "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入 核開発の外貨稼ぎか",
+    "url": "https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/",
+    "role": "破片"
+   },
+   {
+    "title": "日本車26年世界販売、インド市場が中国逆転 強まるエンジン車頼み",
+    "url": "https://www.nikkei.com/article/DGXZQOUC2164D0R21C26A2000000/",
+    "role": "流れる線"
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "title": "年の瀬、枝をはらう",
   "mood": [

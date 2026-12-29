@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "年の瀬、枝をはらう",
+  "mood": [
+   "しずか",
+   "ひきしまる",
+   "すこし不安"
+  ],
+  "caption": "エーアイで社員を減らす企業が3割という調査は、きちんと並んだ格子に。中国の事業を手放して日本に集中するヨーカ堂は、一つだけ残した大きな丸にしました。強いと言われてきたドルのゆらぎは、下を流れる波です。年の終わりに、持つものを選び直しているような一枚になりました。",
+  "art": {
+   "seed": 20261229,
+   "bg": "#e9ebea",
+   "palette": [
+    "#24414f",
+    "#c8643c",
+    "#8fa9ac",
+    "#d9b26a",
+    "#5b5f66"
+   ],
+   "layers": [
+    {
+     "kind": "bloom",
+     "color": 2,
+     "count": 9,
+     "size": 0.7,
+     "chaos": 0.3,
+     "alpha": 0.35
+    },
+    {
+     "kind": "waves",
+     "color": 0,
+     "count": 16,
+     "size": 0.5,
+     "chaos": 0.45,
+     "alpha": 0.6
+    },
+    {
+     "kind": "grid",
+     "color": 4,
+     "count": 10,
+     "size": 0.45,
+     "chaos": 0.3,
+     "alpha": 0.5
+    },
+    {
+     "kind": "sun",
+     "color": 1,
+     "count": 1,
+     "size": 0.5,
+     "chaos": 0.15,
+     "alpha": 0.9
+    },
+    {
+     "kind": "grain",
+     "color": 3,
+     "count": 50,
+     "size": 0.3,
+     "chaos": 0.5,
+     "alpha": 0.5
+    }
+   ]
+  },
+  "sources": [
+   {
+    "title": "主要企業3割がAIで｢社員減らす」、経営改革へ活用広がる 日経調査",
+    "url": "https://www.nikkei.com/article/DGXZQOUC2443J0U6A221C2000000/",
+    "role": "格子"
+   },
+   {
+    "title": "ヨーカ堂が中国事業売却、株式9割を現地企業に 日本に集中",
+    "url": "https://www.nikkei.com/article/DGXZQOGM290AC0Z21C26A2000000/",
+    "role": "大きな丸"
+   },
+   {
+    "title": "「ドル1強」論に死角 米景気に減速サイン、タカ派色薄らぐFOMC",
+    "url": "https://www.nikkei.com/article/DGXZQOUB284890Y6A221C2000000/",
+    "role": "波"
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "title": "液晶の工場に灯る新しい火",
   "mood": [

@@ -1,5 +1,90 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "大みそか、川の向きが変わる",
+  "mood": [
+   "ざわつく",
+   "しんしん",
+   "静かな期待"
+  ],
+  "caption": "半導体株の乱高下と、AIからそれ以外へ向きを変えたお金は、うねりながら曲がる流れに。3000億円を投じる富士通の量子は、静かに広がる輪にしました。工事の2割で入札が決まらない能登の復興は、ところどころ途切れそうな格子です。三が日の大雪の予報は、白い粒になって全体に降っています。荒れた川の上にも雪は同じように積もる、そんな年の終わりです。",
+  "art": {
+   "seed": 20261231,
+   "bg": "#2b3446",
+   "palette": [
+    "#f3f4f1",
+    "#d98b4a",
+    "#6fa3b5",
+    "#8d86b8",
+    "#5d6b7f"
+   ],
+   "layers": [
+    {
+     "kind": "bloom",
+     "color": 4,
+     "count": 10,
+     "size": 0.85,
+     "chaos": 0.3,
+     "alpha": 0.5
+    },
+    {
+     "kind": "grid",
+     "color": 4,
+     "count": 8,
+     "size": 0.5,
+     "chaos": 0.6,
+     "alpha": 0.6
+    },
+    {
+     "kind": "flow",
+     "color": 1,
+     "count": 190,
+     "size": 0.55,
+     "chaos": 0.8,
+     "alpha": 0.65
+    },
+    {
+     "kind": "rings",
+     "color": 2,
+     "count": 7,
+     "size": 0.5,
+     "chaos": 0.15,
+     "alpha": 0.8
+    },
+    {
+     "kind": "grain",
+     "color": 0,
+     "count": 140,
+     "size": 0.35,
+     "chaos": 0.6,
+     "alpha": 0.8
+    }
+   ]
+  },
+  "sources": [
+   {
+    "title": "半導体株が乱高下、AIから非AIへマネー旋回 裾野広がる日本株健闘",
+    "url": "https://www.nikkei.com/article/DGXZQOUB2163H0R21C26A2000000/",
+    "role": "曲がる流れ"
+   },
+   {
+    "title": "富士通が量子分野に3000億円 社長「総合力で勝負」、供給網の構築も",
+    "url": "https://www.nikkei.com/article/DGXZQOUC04BCK0U6A201C2000000/",
+    "role": "広がる輪"
+   },
+   {
+    "title": "能登地震3年、復興工事2割で入札不調 技術者不足・アクセス難が阻む",
+    "url": "https://www.nikkei.com/article/DGXZQOUD104M60Q6A211C2000000/",
+    "role": "格子"
+   },
+   {
+    "title": "正月三が日、大雪や暴風に警戒を 帰省のUターン直撃か",
+    "url": "https://www.nikkei.com/article/DGXZQOUD3027X0Q6A231C2000000/",
+    "role": "白い粒"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "title": "三億の星と、朝の値札",
   "mood": [

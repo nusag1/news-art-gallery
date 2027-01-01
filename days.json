@@ -1,5 +1,103 @@
 [
  {
+  "date": "2027-01-02",
+  "title": "からっぽの金庫に、初日の名残",
+  "mood": [
+   "澄んだ",
+   "すこし尖った",
+   "入れかわる"
+  ],
+  "caption": "液晶工場がデータセンターに生まれ変わる話を、いちばん大きな丸にしました。強気に寄っていくAI参謀は赤い破片、即断即決の投資競争は横切る速い流れです。個人情報を「持たない」と決めた銀行は、中がすけた格子に。70歳まで走る運転士は、奥で静かに重なる輪になりました。快晴の冬の朝らしく、地の色は薄い空色です。",
+  "art": {
+   "seed": 20270102,
+   "bg": "#e6edf0",
+   "palette": [
+    "#e0a23c",
+    "#c2483d",
+    "#2f6f8f",
+    "#8fa9b5",
+    "#34424f"
+   ],
+   "layers": [
+    {
+     "kind": "bloom",
+     "color": 3,
+     "count": 8,
+     "size": 0.8,
+     "chaos": 0.2,
+     "alpha": 0.45
+    },
+    {
+     "kind": "rings",
+     "color": 3,
+     "count": 6,
+     "size": 0.6,
+     "chaos": 0.1,
+     "alpha": 0.7
+    },
+    {
+     "kind": "grid",
+     "color": 4,
+     "count": 9,
+     "size": 0.5,
+     "chaos": 0.15,
+     "alpha": 0.45
+    },
+    {
+     "kind": "flow",
+     "color": 2,
+     "count": 170,
+     "size": 0.5,
+     "chaos": 0.35,
+     "alpha": 0.7
+    },
+    {
+     "kind": "sun",
+     "color": 0,
+     "count": 1,
+     "size": 0.6,
+     "chaos": 0.1,
+     "alpha": 0.9
+    },
+    {
+     "kind": "shards",
+     "color": 1,
+     "count": 12,
+     "size": 0.4,
+     "chaos": 0.7,
+     "alpha": 0.75
+    }
+   ]
+  },
+  "sources": [
+   {
+    "title": "AI参謀、「忖度」で7割が強硬策に 安保危機12万回シミュレーション",
+    "url": "https://www.nikkei.com/article/DGXZQOUA036P10T01C26A2000000/",
+    "role": "赤い破片"
+   },
+   {
+    "title": "経済「準大国」日本、投資競争は即断即決 日本貿易会・岡藤正広会長",
+    "url": "https://www.nikkei.com/article/DGXZQOUC110A10R11C26A2000000/",
+    "role": "速い流れ"
+   },
+   {
+    "title": "三菱UFJやみずほ、個人情報｢持たず｣に転換 8000万口座サイバー防御",
+    "url": "https://www.nikkei.com/article/DGXZQOUB152AV0V11C26A2000000/",
+    "role": "すけた格子"
+   },
+   {
+    "title": "東武鉄道、70歳まで運転士勤務可能に 50代大量退職に備え",
+    "url": "https://www.nikkei.com/article/DGXZQOUC100VQ0Q6A810C2000000/",
+    "role": "重なる輪"
+   },
+   {
+    "title": "堺、KDDIが液晶工場をデータセンターに転用 新産業生む基盤に",
+    "url": "https://www.nikkei.com/article/DGXZQOUC179S00X11C26A2000000/",
+    "role": "大きな丸"
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "title": "大みそか、川の向きが変わる",
   "mood": [
